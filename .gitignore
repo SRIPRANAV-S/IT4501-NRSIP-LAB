@@ -1,0 +1,7 @@
+# OS system files
+.DS_Store
+Thumbs.db
+
+# IDE and agents config
+.gemini/
+.agents/
